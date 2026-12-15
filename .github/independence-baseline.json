@@ -1,0 +1,22 @@
+[
+ {
+  "rule": "escape",
+  "file": "build.mjs",
+  "text": "const argv = (f) => { const i = process.argv.indexOf(f); return i > 0 ? process.argv[i + 1] : null; }; const KH = path.resolve(argv(\"--khora\") ?? process.env.KHORA_DIR ?? path.join(HERE, \"../khora\"));"
+ },
+ {
+  "rule": "sibling",
+  "file": "build.mjs",
+  "text": "const argv = (f) => { const i = process.argv.indexOf(f); return i > 0 ? process.argv[i + 1] : null; }; const KH = path.resolve(argv(\"--khora\") ?? process.env.KHORA_DIR ?? path.join(HERE, \"../khora\"));"
+ },
+ {
+  "rule": "escape",
+  "file": "test/scholia.test.mjs",
+  "text": "const KHORA = process.env.KHORA_DIR ?? path.join(HERE, \"../../khora\");"
+ },
+ {
+  "rule": "sibling",
+  "file": "test/scholia.test.mjs",
+  "text": "const KHORA = process.env.KHORA_DIR ?? path.join(HERE, \"../../khora\");"
+ }
+]
